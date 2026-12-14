@@ -14,9 +14,7 @@
 
 ## 🧭 What I do
 
-I design and build production systems from the ground up: frontend, backend, infrastructure, customer flows and operations. Most of my work is commercial and client-owned, so my public GitHub activity is only a small part of the work I actually deliver.
-
-I have created complete websites, game panels, web-hosting panels and advanced billing systems from scratch — turning product requirements into working, scalable platforms.
+I build complete production systems from scratch: frontend, backend, infrastructure, client dashboards, game panels, web-hosting panels and billing systems. Most of my work is commercial and client-owned, so GitHub shows only a small part of what I deliver professionally.
 
 ## 🏢 Reaver Technologies
 
@@ -32,28 +30,44 @@ Creators from **100K to 1M+ subscribers** have used and promoted our hosting eco
 
 ## 🧪 Hostified — a separate company
 
-[Hostified](https://hostified.in) is separate from Reaver Technologies and its three child companies. I co-founded Hostified, an independent hosting testing and certification platform.
-
-Hostified evaluates VPS, cloud and dedicated infrastructure like a real customer would: it purchases plans, uses the normal checkout and provisioning flow, runs blind infrastructure tests, publishes methodology and evidence, and highlights issues such as overselling, hidden throttling or misleading “unlimited” claims.
-
-The goal is simple: make hosting comparisons more transparent, repeatable and evidence-based.
+[Hostified](https://hostified.in) is separate from Reaver Technologies. I co-founded Hostified, an independent hosting testing and certification platform. It purchases VPS, cloud and dedicated plans like a real customer, runs blind infrastructure tests, publishes methodology and evidence, and identifies issues such as overselling, hidden throttling and misleading “unlimited” claims.
 
 ## 🛠️ Selected work
 
-### Hosting and game infrastructure
+### Reaver Hosting — complete hosting platform
 
-- Built hosting websites, game panels and customer-facing dashboards from scratch.
-- Designed frontend and backend flows for provisioning, service management and support.
-- Worked on performance-focused game-server infrastructure, VPS workflows and hosting operations.
-- Built billing and client systems with automation, service lifecycle handling and customer self-service.
+I built the Reaver Hosting website and platform as a production-ready solution for game-hosting businesses, including:
+
+- 60+ designed pages: homepage, products, billing, dashboard, legal, knowledgebase, support and contact flows.
+- Modern responsive UI with a dark gaming aesthetic, interactive sections and mobile/tablet/desktop layouts.
+- Full admin panel for users, products, orders, coupons, analytics, email settings, offer letters and site content.
+- Complete billing system with cart, product billing, invoices, discount codes, payment-gateway support and automated order handling.
+- Order management with payment verification, delivery flow and server-provisioning integration.
+- SMTP email automation for registrations, purchases, cart notifications, offers, campaigns and password emails.
+- Offer-letter generator and sender with roles and PDF-ready documents.
+- Secure authentication with sessions, protected admin routes, Google OAuth and Discord OAuth.
+- Pterodactyl API integration for account creation, instant server delivery, account sync and automated provisioning.
+- Game hosting, VPS hosting and other-services product categories with OS, location and resource selectors.
+
+### 🤖 AI-powered hosting panels
+
+Both the game panel and web-hosting panel include practical AI tooling:
+
+- AI log analysis and troubleshooting
+- AI performance optimization
+- AI script maker and AI configuration writer
+- AI website builder for hosting businesses
+- Automatic DNS record creation
+- Scheduled email and mailing-list system for bulk campaigns
+- Drag-and-drop editors for website sections, text, fonts and images
 
 ### Kuralix Hosting
 
-I created the [Kuralix Hosting](https://kuralix.eu/) website for a European hosting brand. The platform presents Minecraft and game hosting, app/bot hosting, bare-metal services, Ryzen 9 hardware, NVMe storage, DDoS protection, instant deployment, backups and customer onboarding.
+I created the [Kuralix Hosting](https://kuralix.eu/) website for a European hosting brand. It presents Minecraft and game hosting, app/bot hosting, bare-metal services, Ryzen 9 hardware, NVMe storage, DDoS protection, instant deployment, backups and customer onboarding.
 
 ### Open-source education
 
-On [The Reaver Tech YouTube channel](https://www.youtube.com/@thereaverzone/videos), I publish free scripts, open-source tools and tutorials to help developers build and deploy practical systems.
+On [The Reaver Tech YouTube channel](https://www.youtube.com/@thereaverzone/videos), I publish free scripts, open-source tools and tutorials for developers.
 
 ## 🧰 Skills and technologies
 
@@ -66,13 +80,14 @@ On [The Reaver Tech YouTube channel](https://www.youtube.com/@thereaverzone/vide
 ![UI/UX](https://img.shields.io/badge/UI%2FUX-FF61F6?style=for-the-badge&logo=figma&logoColor=white)
 ![Game Servers](https://img.shields.io/badge/Game%20Servers-7C3AED?style=for-the-badge&logo=steam&logoColor=white)
 ![Billing Systems](https://img.shields.io/badge/Billing%20Systems-10B981?style=for-the-badge&logo=stripe&logoColor=white)
+![AI Integrations](https://img.shields.io/badge/AI%20Integrations-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
 ![GitHub](https://img.shields.io/badge/Open%20Source-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📊 Public GitHub activity
 
-GitHub does not represent all of my professional output: much of my work is private, commercial or client-owned. The panels below show my **public activity and repositories**, not a manufactured commit count.
+My GitHub activity is not a complete measure of my work: much of my professional output is private, commercial or client-owned. This section shows public repositories and public contribution history without inventing or inflating commit numbers.
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naksh15&theme=tokyonight" alt="All-time public GitHub activity" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naksh15&theme=tokyonight" alt="Public GitHub activity history" width="100%" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=Naksh15&show_icons=true&hide=contribs&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=22D3EE" alt="Public GitHub repository statistics" />
 
@@ -88,9 +103,7 @@ GitHub does not represent all of my professional output: much of my work is priv
 - [The Reaver Tech on YouTube](https://www.youtube.com/@thereaverzone/videos)
 
 <div align="center">
-
 <img src="1%20(6).png" width="220" alt="Reaver Technologies logo" />
 
 ### Building dependable technology for hosting, gaming and online businesses. ⚡
-
 </div>
