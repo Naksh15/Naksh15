@@ -22,7 +22,7 @@ I build complete production systems from scratch: frontend, backend, infrastruct
 
 | Company | Focus |
 | --- | --- |
-| [Reaver Hosting](https://reavertechnologies.in/hosting) | Game servers, VPS, cloud infrastructure and hosting operations |
+| [Reaver Hosting](https://reaverhosting.com/) | Game servers, VPS, cloud infrastructure and hosting operations |
 | [Reaver Esports](https://reavertechnologies.in/esports) | Esports, gaming communities and creator-focused infrastructure |
 | [Reaver Developments](https://reavertechnologies.in/developments) | Software products, engineering and custom development |
 
@@ -31,6 +31,14 @@ Creators from **100K to 1M+ subscribers** have used and promoted our hosting eco
 ## 🧪 Hostified — a separate company
 
 [Hostified](https://hostified.in) is separate from Reaver Technologies. I co-founded Hostified, an independent hosting testing and certification platform. It purchases VPS, cloud and dedicated plans like a real customer, runs blind infrastructure tests, publishes methodology and evidence, and identifies issues such as overselling, hidden throttling and misleading “unlimited” claims.
+
+
+## 🌟 Products and projects
+
+- [Reaver Hosting](https://reaverhosting.com/) — Global game-server, VPS and cloud hosting powered by a custom AI control panel, with instant deployment, daily backups, AI DDoS mitigation and infrastructure across the USA, Europe, Singapore and Australia.
+- [Hostified](https://hostified.in/) — Independent hosting testing and certification platform built around real-customer purchases, blind testing, transparent methodology and public evidence.
+- [ReClip](https://reclip.reaver.in/) — Android gameplay recorder with local recording, instant replay while recording continues, trimming and clip export.
+- [Ledger](https://ledger-app.reaverhosting.cloud/) — Money-management application created for a liquor-shop business.
 
 ## 🛠️ Selected work
 
@@ -93,7 +101,7 @@ My GitHub activity is not a complete measure of my work: much of my professional
 
 ## 🔗 Explore
 
-- [Reaver Hosting](https://reavertechnologies.in/hosting)
+- [Reaver Hosting](https://reaverhosting.com/)
 - [Reaver Esports](https://reavertechnologies.in/esports)
 - [Reaver Developments](https://reavertechnologies.in/developments)
 - [Hostified](https://hostified.in)
