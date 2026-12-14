@@ -34,9 +34,9 @@ Creators from **100K to 1M+ subscribers** have used and promoted our hosting eco
 
 ## 🛠️ Selected work
 
-### Reaver Hosting — complete hosting platform
+### Kuralix Hosting — complete hosting platform
 
-I built the Reaver Hosting website and platform as a production-ready solution for game-hosting businesses, including:
+I built this complete Kuralix Hosting website and platform for a European hosting business, including:
 
 - 60+ designed pages: homepage, products, billing, dashboard, legal, knowledgebase, support and contact flows.
 - Modern responsive UI with a dark gaming aesthetic, interactive sections and mobile/tablet/desktop layouts.
@@ -49,9 +49,9 @@ I built the Reaver Hosting website and platform as a production-ready solution f
 - Pterodactyl API integration for account creation, instant server delivery, account sync and automated provisioning.
 - Game hosting, VPS hosting and other-services product categories with OS, location and resource selectors.
 
-### 🤖 AI-powered hosting panels
+### Reaver Hosting — AI-powered panels
 
-Both the game panel and web-hosting panel include practical AI tooling:
+For Reaver Hosting, I built AI-powered game and web-hosting panel features:
 
 - AI log analysis and troubleshooting
 - AI performance optimization
@@ -61,9 +61,7 @@ Both the game panel and web-hosting panel include practical AI tooling:
 - Scheduled email and mailing-list system for bulk campaigns
 - Drag-and-drop editors for website sections, text, fonts and images
 
-### Kuralix Hosting
 
-I created the [Kuralix Hosting](https://kuralix.eu/) website for a European hosting brand. It presents Minecraft and game hosting, app/bot hosting, bare-metal services, Ryzen 9 hardware, NVMe storage, DDoS protection, instant deployment, backups and customer onboarding.
 
 ### Open-source education
 
